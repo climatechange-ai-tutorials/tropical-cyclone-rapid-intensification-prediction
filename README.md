@@ -54,7 +54,7 @@ Participants should be familiar with:
 | `emissions-reporting/` | Energy/carbon reporting |
 | `figures/` | Diagrams used in the notebook |
 
-A fixed copy of IBTrACS (August 2026) and the precomputed ERA5 and satellite feature files are published as a [GitHub release](https://github.com/ccai-tropicalcycloneri-tutorial-2026/tropicalcycloneriprediction/releases/tag/dataset_v4) and are downloaded by the notebook.
+A fixed copy of IBTrACS (August 2026) and the precomputed ERA5 and satellite feature files are published as a [GitHub release](https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction/releases/tag/tutorial-data) and are downloaded by the notebook.
 
 ---
 
@@ -76,7 +76,7 @@ See `requirements.txt` for the complete environment.
 ---
 
 ## Access this tutorial
-We recommend executing this notebook in a Colab environment to manage all necessary dependencies. <a target="_blank" href="https://colab.research.google.com/github/ccai-tropicalcycloneri-tutorial-2026/tropicalcycloneriprediction/blob/main/notebook/tropicalcyclone_rapidintensification.ipynb">
+We recommend executing this notebook in a Colab environment to manage all necessary dependencies. <a target="_blank" href="https://colab.research.google.com/github/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction/blob/main/notebook/tropicalcyclone_rapidintensification.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
 </a>
 
@@ -87,8 +87,8 @@ To run locally, we recommend [uv](https://docs.astral.sh/uv/), which also instal
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # 2. In a new terminal: get the tutorial, set up Python 3.13, and install the packages
-git clone https://github.com/ccai-tropicalcycloneri-tutorial-2026/tropicalcycloneriprediction.git
-cd tropicalcycloneriprediction
+git clone https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction.git
+cd tropical-cyclone-rapid-intensification-prediction
 uv venv --python 3.13 --seed      # Python 3.13 environment in .venv (--seed adds pip)
 uv pip install -r requirements.txt jupyter
 uv run jupyter notebook notebook/tropicalcyclone_rapidintensification.ipynb
@@ -138,15 +138,17 @@ Usage of this tutorial is subject to the MIT License.
 ## Cite
 
 ### Plain Text
-Ghewari, S., & Mitra, A. (2026). Tropical Cyclone Rapid Intensification (RI) Prediction using Machine Learning [Tutorial]. NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning. https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction
+Ghewari, S., & Mitra, A. (2026). Tropical Cyclone Rapid Intensification (RI) Prediction using Machine Learning [Tutorial]. In Tackling Climate Change with Machine Learning Workshop at NeurIPS 2026. Climate Change AI.
 
 ### BibTeX
 ```bibtex
 @misc{ghewari2026tropical,
-  title        = {Tropical Cyclone Rapid Intensification (RI) Prediction using Machine Learning},
-  author       = {Ghewari, Sukhada and Mitra, Adway},
-  year         = {2026},
-  howpublished = {Tutorial at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning},
-  url          = {https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction}
+  title={Tropical Cyclone Rapid Intensification (RI) Prediction using Machine Learning},
+  author={Ghewari, Sukhada and Mitra, Adway},
+  year={2026},
+  organization={Climate Change AI},
+  type={Tutorial},
+  booktitle={Tackling Climate Change with Machine Learning Workshop at NeurIPS 2026},
+  howpublished={\url{https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction}}
 }
 ```

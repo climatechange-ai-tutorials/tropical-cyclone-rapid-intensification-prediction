@@ -8,7 +8,7 @@ This dataset describes tropical cyclones every 6 hours from 1980 to 2025 and is 
 - **ERA5** (Hersbach et al., 2020): environmental features (sea surface temperature, sea level pressure, water vapor, and wind shear) around each storm. Precomputed and published as `era5_features.parquet`.
 - **GridSat-B1** (Knapp et al., 2011): cold-cloud fractions from infrared satellite images near each storm center. Precomputed and published as `satellite_features.parquet`.
 
-The two precomputed files are published in the [`dataset_v4` GitHub release](https://github.com/ccai-tropicalcycloneri-tutorial-2026/tropicalcycloneriprediction/releases/tag/dataset_v4). The notebook also shows step by step how the features are computed for one example observation (Hurricane Katrina, 2005).
+The two precomputed files and the IBTrACS copy are published in the repository's [GitHub release](https://github.com/climatechange-ai-tutorials/tropical-cyclone-rapid-intensification-prediction/releases/tag/tutorial-data). The notebook also shows step by step how the features are computed for one example observation (Hurricane Katrina, 2005).
 
 ## Motivation
 - **For what purpose was the dataset created?** To teach how to build an ML model for 24-hour RI prediction from public, physically meaningful features, in the spirit of the Statistical Hurricane Intensity Prediction Scheme (SHIPS; DeMaria & Kaplan, 1999). Precomputing the ERA5 and satellite features lets learners run the tutorial without downloading large gridded datasets.
@@ -56,7 +56,7 @@ The dataset does not relate to people, so the remaining questions in this sectio
 
 ## Distribution
 - **Will the dataset be distributed to third parties outside of the entity (e.g., company, institution, organization) on behalf of which the dataset was created?** Yes, publicly, as part of this tutorial.
-- **How will the dataset will be distributed (e.g., tarball on website, API, GitHub)? Does the dataset have a digital object identifier (DOI)?** As Parquet files in a GitHub release (`dataset_v4`). No DOI.
+- **How will the dataset will be distributed (e.g., tarball on website, API, GitHub)? Does the dataset have a digital object identifier (DOI)?** As files in the repository's GitHub release: two Parquet files and a CSV copy of IBTrACS. No DOI.
 - **When will the dataset be distributed?** It is available now.
 - **Will the dataset be distributed under a copyright or other intellectual property (IP) license, and/or under applicable terms of use (ToU)?** The repository is under the MIT License. Users must also follow the terms of the source data: IBTrACS and GridSat-B1 (NOAA NCEI) and ERA5 (Copernicus Climate Change Service licence, see the [CDS dataset page](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels)).
 - **Have any third parties imposed IP-based or other restrictions on the data associated with the instances?** Only the source data terms listed above.
