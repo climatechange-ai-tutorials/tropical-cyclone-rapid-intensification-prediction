@@ -40,7 +40,7 @@ Participants should be familiar with:
 ### Tutorial walkthrough video
 
 ➡️ [**Video URL**](url)
-**Duration:** [XX minutes]
+**Duration:** 1 hour 36 minutes
 
 ---
 
