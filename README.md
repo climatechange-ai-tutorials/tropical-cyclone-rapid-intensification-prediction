@@ -39,7 +39,8 @@ Participants should be familiar with:
 
 ### Tutorial walkthrough video
 
-➡️ [**Video URL**](url)
+➡️ [**Video URL**](https://www.youtube.com/watch?v=S_j-jgw5v8A)
+
 **Duration:** 1 hour 36 minutes
 
 ---
